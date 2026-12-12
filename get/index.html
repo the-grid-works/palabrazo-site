@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Palabrazo</title>
+<meta name="description" content="La palabra del día en español. Seis intentos. Sin anuncios.">
+<script>
+(function () {
+  var ua = navigator.userAgent || "";
+  var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && "ontouchend" in document);
+  var android = /Android/.test(ua);
+  if (ios) location.replace("https://apps.apple.com/app/id6811220066");
+  else if (android) location.replace("https://play.google.com/store/apps/details?id=com.syntheticm2m.palabrazo");
+})();
+</script>
+<style>
+  :root{color-scheme:dark}
+  body{margin:0;background:#0F1420;color:#E8E4D8;font:17px/1.5 Georgia,"Times New Roman",serif;display:grid;place-items:center;min-height:100vh;text-align:center}
+  main{padding:32px 24px;max-width:420px}
+  h1{font-size:44px;margin:0 0 6px;letter-spacing:.02em}
+  h1 b{color:#F2C86B}
+  p{opacity:.8;margin:0 0 28px}
+  a{display:block;margin:12px 0;padding:14px 18px;border-radius:14px;background:#F2C86B;color:#1A1400;text-decoration:none;font:700 16px system-ui,sans-serif}
+  a.alt{background:transparent;color:#F2C86B;border:1px solid rgba(242,200,107,.5)}
+</style>
+</head>
+<body>
+<main>
+  <h1>PALA<b>BRAZO</b></h1>
+  <p>La palabra del día en español. Seis intentos. Sin anuncios.</p>
+  <a href="https://apps.apple.com/app/id6811220066">Descargar en el App Store</a>
+  <a class="alt" href="https://play.google.com/store/apps/details?id=com.syntheticm2m.palabrazo">Descargar en Google Play</a>
+</main>
+</body>
+</html>
